@@ -1,0 +1,4 @@
+*.gguf
+workspace/
+server.log
+__pycache__/
